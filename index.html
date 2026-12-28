@@ -1,33 +1,41 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Algami Games</title>
-<meta name="description" content="Juegos para el móvil. Sudoku: Rule Twists, muy pronto en Google Play.">
+<meta name="description" content="Juegos para el móvil. Sudoku: Rule Twists, muy pronto en Google Play."><meta name="theme-color" content="#DCE2E9">
 <meta property="og:title" content="Algami Games"><meta property="og:image" content="https://algamigames.github.io/img/sudoku.png">
 <link rel="icon" href="/img/icono.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/img/icono.png">
 <link rel="alternate" hreflang="es" href="https://algamigames.github.io/"><link rel="alternate" hreflang="en" href="https://algamigames.github.io/en/">
 <style>
-@font-face{font-family:Newsreader;src:url(/letras/Newsreader-SemiBold.ttf);font-weight:600;font-display:swap}
 @font-face{font-family:Atkinson;src:url(/letras/AtkinsonHyperlegible-Regular.ttf);font-weight:400;font-display:swap}
 @font-face{font-family:Atkinson;src:url(/letras/AtkinsonHyperlegible-Bold.ttf);font-weight:700;font-display:swap}
 *{box-sizing:border-box}
-body{margin:0;background:#F7F2E8;color:#2b2320;font:18px/1.55 Atkinson,system-ui,sans-serif}
-main,footer{max-width:960px;margin:auto;padding:0 20px}
-.idioma{text-align:right;padding-top:16px}
-a{color:#B3211F;text-underline-offset:3px}
-a:focus-visible{outline:3px solid #F3A63B;outline-offset:3px}
-h1{margin:32px 0 56px}h1 img{display:block;width:min(100%,460px);height:auto;margin:auto}
-.grafico{display:block;width:100%;height:auto;border-radius:10px}
-h2{font:600 clamp(30px,6vw,42px)/1.15 Newsreader,Georgia,serif;margin:28px 0 8px}
-p{margin:0 0 12px;max-width:62ch}
-.capturas{display:flex;gap:14px;overflow-x:auto;padding:16px 0 12px;scroll-snap-type:x proximity}
-.capturas img{width:230px;height:auto;flex:none;border-radius:8px;scroll-snap-align:start}
-footer{margin-top:56px;padding-top:20px;padding-bottom:40px;border-top:1px solid #dccfb9}
+body{margin:0;background:#DCE2E9;color:#14283F;font:18px/1.55 Atkinson,system-ui,sans-serif}
+a{color:#1B4B8F;text-underline-offset:3px}
+a:focus-visible,[tabindex]:focus-visible{outline:3px solid #9A6414;outline-offset:3px}
+p{margin:0 0 12px}
+.bloque{border-radius:8px;padding:22px 24px;color:#fff;margin-bottom:12px}
+.bloque a{color:#fff}
+.noche{background:#123766}.azul{background:#1B4B8F}.claro{background:#2F63AE}.ocre{background:#9A6414}.verde{background:#2D7059}
+main{max-width:1000px;margin:auto;padding:14px 16px 40px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 4px 20px}
+h1{margin:0;line-height:0}h1 img{width:min(56vw,300px);height:auto}
+.juego{padding:0;overflow:hidden}.juego img{display:block;width:100%;height:auto}
+.juego div{padding:22px 24px 26px}
+h2{font-size:clamp(27px,5.5vw,38px);line-height:1.15;margin:0 0 10px}
+.juego p{max-width:60ch}
+.pronto{display:inline-block;background:#F0B95A;color:#14283F;font-weight:700;padding:9px 16px;margin:10px 0 0 4px!important;transform:rotate(-2deg)}
+.reglas{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:12px}
+.reglas .bloque{margin:0;padding:16px 18px}
+h3{margin:0 0 2px;font-size:22px;line-height:1.2}.reglas p{margin:0}
+.capturas{display:flex;gap:12px;overflow-x:auto;padding:4px 0 16px;scroll-snap-type:x proximity}
+.capturas img{width:236px;height:auto;flex:none;border-radius:8px;scroll-snap-align:start}
+.pie{display:flex;flex-wrap:wrap;gap:6px 28px}.pie p{margin:0;overflow-wrap:anywhere}
+@media(max-width:700px){.reglas{grid-template-columns:1fr}}
 </style></head><body><main>
-<div class="idioma"><a href="/en/" lang="en">English</a></div>
-<h1><img src="/img/logo.svg" alt="Algami Games" width="460" height="161"></h1>
-<section><img class="grafico" src="/img/sudoku.png" alt="Sudoku: Rule Twists" width="1024" height="500">
-<h2>Sudoku: Rule Twists</h2>
-<p>Los sudokus de siempre y desafíos que cambian las reglas: resolver las cajas en orden, ir casilla a casilla o seguir un tablero que no se acaba. Se juega sin conexión.</p><p><strong>Muy pronto en Google Play para Android.</strong></p>
-<div class="capturas" tabindex="0" role="group" aria-label="Capturas del juego"><img src="/img/es1.jpg" alt="Captura 1" loading="lazy"><img src="/img/es2.jpg" alt="Captura 2" loading="lazy"><img src="/img/es3.jpg" alt="Captura 3" loading="lazy"><img src="/img/es4.jpg" alt="Captura 4" loading="lazy"><img src="/img/es5.jpg" alt="Captura 5" loading="lazy"><img src="/img/es6.jpg" alt="Captura 6" loading="lazy"><img src="/img/es7.jpg" alt="Captura 7" loading="lazy"></div>
-<p><a href="/sudoku/privacidad/#es">Política de privacidad del juego</a></p></section>
-</main><footer><p>Contacto: <a href="mailto:algami.games.studio@gmail.com">algami.games.studio@gmail.com</a></p></footer></body></html>
+<header><h1><img src="/img/logo.svg" alt="Algami Games" width="460" height="161"></h1><a href="/en/" lang="en">English</a></header>
+<section class="bloque noche juego"><img src="/img/sudoku.png" alt="" width="1024" height="500">
+<div><h2>Sudoku: Rule Twists</h2><p>Los sudokus de siempre y seis desafíos que cambian una regla. Se juega sin conexión y sin crear ninguna cuenta.</p><p class="pronto">Muy pronto en Google Play para Android</p></div></section>
+<div class="reglas"><section class="bloque ocre"><h3>Seis desafíos</h3><p>Cajas en orden, casilla a casilla, diagonal, pares e impares, tres vidas e infinito.</p></section><section class="bloque claro"><h3>Cada día, uno nuevo</h3><p>El mismo desafío para todos, y una racha que mantener.</p></section><section class="bloque verde"><h3>Libros para imprimir</h3><p>De 50, 100 o 200 sudokus, con la compra que quita los anuncios.</p></section></div>
+<div class="capturas" tabindex="0" role="group" aria-label="Capturas del juego"><img src="/img/es1.jpg" alt="Captura 1" width="640" height="1138" loading="lazy"><img src="/img/es2.jpg" alt="Captura 2" width="640" height="1138" loading="lazy"><img src="/img/es3.jpg" alt="Captura 3" width="640" height="1138" loading="lazy"><img src="/img/es4.jpg" alt="Captura 4" width="640" height="1138" loading="lazy"><img src="/img/es5.jpg" alt="Captura 5" width="640" height="1138" loading="lazy"><img src="/img/es6.jpg" alt="Captura 6" width="640" height="1138" loading="lazy"><img src="/img/es7.jpg" alt="Captura 7" width="640" height="1138" loading="lazy"><img src="/img/es8.jpg" alt="Captura 8" width="640" height="1138" loading="lazy"></div>
+<footer class="bloque noche pie"><p><a href="/sudoku/privacidad/#es">Política de privacidad del juego</a></p><p>Contacto: <a href="mailto:algami.games.studio@gmail.com">algami.games.studio@gmail.com</a></p><p>© 2026 Algami Games</p></footer>
+</main></body></html>
